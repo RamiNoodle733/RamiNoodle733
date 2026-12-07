@@ -39,7 +39,42 @@ My work includes the interface, data presentation, responsive design, comparison
 
 <sub>Real screenshots captured from the live website on October 8, 2026. The animal count is a dated snapshot. Ratings and simulated matchups are game-style interpretations of animal traits.</sub>
 
+Both Roblox games use the same Animal Battle Stats research and roster.
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<h3><img src="./assets/projects/9-islands-icon.webp" alt="" width="36" height="36" align="middle"/> &nbsp; 9 Islands RPG</h3>
+<p>Explore nine islands, collect real-animal photo cards, and duel wild packs, guardians, or other players.</p>
+<a href="https://www.roblox.com/games/118592355937726"><img src="./assets/projects/9-islands-cover.webp" alt="9 Islands RPG gameplay artwork showing a Ranger riding through an island settlement" width="100%"/></a>
+<br/><a href="https://www.roblox.com/games/118592355937726">Play on Roblox</a>
+</td>
+<td width="50%" valign="top">
+<h3><img src="./assets/projects/animal-quiz-icon.webp" alt="" width="36" height="36" align="middle"/> &nbsp; Who Would Win? Animal Quiz</h3>
+<p>Go head-to-head across seven rounds on animal matchups, sizes, and weights. A bot can take the second seat.</p>
+<a href="https://www.roblox.com/games/113904062957932"><img src="./assets/projects/animal-quiz-cover.webp" alt="Who Would Win? Animal Quiz artwork showing a polar bear and an African lion on a golden scale" width="100%"/></a>
+<br/><a href="https://www.roblox.com/games/113904062957932">Play on Roblox</a>
+</td>
+</tr>
+</table>
+
+<sub><a href="./assets/projects/credits.md">Game artwork and photo credits</a></sub>
+
 ## Selected projects
+
+<table>
+<tr>
+<td width="64%" valign="top">
+<h3><img src="./assets/projects/loadline-logo.png" alt="" width="40" height="40" align="middle"/> &nbsp; Loadline</h3>
+<p>Hourly electricity demand forecasts for the Texas grid, published a day ahead and scored against actual demand and ERCOT’s forecast.</p>
+<p><sub><b>Python · XGBoost · GitHub Actions</b></sub></p>
+<a href="https://raminoodle733.github.io/loadline/">Dashboard</a> · <a href="https://github.com/RamiNoodle733/loadline">Source</a> · <a href="https://github.com/RamiNoodle733/loadline/blob/main/track_record/README.md">Track record</a> · <a href="https://github.com/RamiNoodle733/loadline/blob/main/results/scorecard.md">Backtest</a>
+</td>
+<td width="36%" align="center" valign="middle">
+<a href="https://raminoodle733.github.io/loadline/"><img src="./assets/projects/loadline-cover.jpg" alt="Loadline’s visualization of a year of Texas electricity demand, with one illuminated line per day" width="300"/></a>
+</td>
+</tr>
+</table>
 
 <table>
 <tr>
