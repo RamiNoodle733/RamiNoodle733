@@ -8,15 +8,13 @@ B.S. Computer Science, Cum Laude · University of Houston · CompTIA A+ · [Link
 
 **Creator and developer** · [Website](https://animalbattlestats.com) · [Source](https://github.com/RamiNoodle733/animal-battle-stats) · [Project story](https://devpost.com/software/animal-battle-stats)
 
-<p align="center">
-  <a href="https://animalbattlestats.com/compare?a=grizzly-bear&amp;b=gorilla&amp;nb=2"><img src="https://animalbattlestats.com/matchup-card/v1/grizzly-bear/1/gorilla/2/neutral.jpg" alt="Who would win, one grizzly bear or two gorillas? Open the matchup on Animal Battle Stats" width="560"/></a>
-</p>
+[![Animal Battle Stats simulator comparing one grizzly bear with two gorillas on neutral ground. The grizzly leads 53% to 47%.](./assets/projects/abs-simulator.png)](https://animalbattlestats.com/compare?a=grizzly-bear&b=gorilla&nb=2)
 
-[**Pick a winner**](https://animalbattlestats.com/compare?a=grizzly-bear&b=gorilla&nb=2), then add a third gorilla and see how the odds change.
+[**Open this matchup**](https://animalbattlestats.com/compare?a=grizzly-bear&b=gorilla&nb=2) and add a third gorilla to see who takes the lead.
 
-I built Animal Battle Stats for debates like this. It turns measurements such as weight and speed into fighting-game ratings. Each animal has a profile with sources, and the simulator lets you change the terrain or team size and run the matchup again.
+I built a simulator that turns measurements like weight and speed into fighting-game stats. You can check the sources on each animal's profile, change the terrain, or run a tournament.
 
-The site includes rankings, tournament brackets and community discussions. I use JavaScript, Astro, Node.js and MongoDB, with release checks for desktop and mobile.
+I use JavaScript, Astro, Node.js and MongoDB, with release checks for desktop and mobile.
 
 <table>
 <tr>
