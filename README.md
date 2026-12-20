@@ -1,20 +1,21 @@
-# Rami Abdelrazzaq
+<a href="https://github.com/A2-OZOLL"><img src="./assets/identity/rami.png" alt="Rami Abdelrazzaq · Computer Science · University of Houston · A2-OZOLL" width="100%" align="middle"/></a>
 
-B.S. Computer Science, Cum Laude · University of Houston · CompTIA A+ · [LinkedIn](https://www.linkedin.com/in/rami-abdelrazzaq)
+## A2-OZOLL
 
-[Animal Battle Stats](#animal-battle-stats) · [Developer tools](#developer-tools) · [Open source](#open-source) · [Experience](#experience) · [Other projects](#other-projects)
+<a href="https://animalbattlestats.com"><img src="./assets/identity/abs.png" alt="Animal Battle Stats" width="48%" align="middle"/></a> <a href="https://github.com/A2-OZOLL/tools/blob/main/codex/find-my-edit/skills/find-my-edit/README.md"><img src="./assets/identity/edit.png" alt="Find My Edit" width="48%" align="middle"/></a> <a href="https://github.com/A2-OZOLL/tools/blob/main/codex/roblox-first-five/skills/roblox-first-five/SKILL.md"><img src="./assets/identity/five.png" alt="First Five" width="48%" align="middle"/></a> <a href="https://github.com/RamiNoodle733/pickcut"><img src="./assets/identity/cut.png" alt="Pickcut" width="48%" align="middle"/></a>
 
-## Animal Battle Stats
+<details>
+<summary>Tools, source code and Roblox games</summary>
 
-**Creator and developer** · [Website](https://animalbattlestats.com) · [Source](https://github.com/RamiNoodle733/animal-battle-stats) · [Project story](https://devpost.com/software/animal-battle-stats)
+**[Animal Battle Stats](https://animalbattlestats.com)** · Compare 347 animals by team size, terrain and six combat stats. [Source](https://github.com/RamiNoodle733/animal-battle-stats) · [Story](https://devpost.com/software/animal-battle-stats)
 
-[![Animal Battle Stats simulator comparing one grizzly bear with two gorillas on neutral ground. The grizzly leads 53% to 47%.](./assets/projects/abs-simulator.png)](https://animalbattlestats.com/compare?a=grizzly-bear&b=gorilla&nb=2)
+**[Find My Edit](https://github.com/A2-OZOLL/tools/blob/main/codex/find-my-edit/skills/find-my-edit/README.md)** · Find a missing edit across Git worktrees and check for conflicts.
 
-[**Open this matchup**](https://animalbattlestats.com/compare?a=grizzly-bear&b=gorilla&nb=2) and add a third gorilla to see who takes the lead.
+**[First Five](https://github.com/A2-OZOLL/tools/blob/main/codex/roblox-first-five/skills/roblox-first-five/SKILL.md)** · Compare player retention with the wait for the first playable moment in a Roblox game.
 
-I built a simulator that turns measurements like weight and speed into fighting-game stats. You can check the sources on each animal's profile, change the terrain, or run a tournament.
+**[Pickcut](https://github.com/RamiNoodle733/pickcut)** · Keep gameplay and the score in view when converting widescreen clips to vertical video. [Demo](https://github.com/RamiNoodle733/pickcut/blob/main/example/demo.gif)
 
-I use JavaScript, Astro, Node.js and MongoDB, with release checks for desktop and mobile.
+[Install both plugins for Codex or Claude Code](https://github.com/A2-OZOLL/tools#readme)
 
 <table>
 <tr>
@@ -33,56 +34,73 @@ I use JavaScript, Astro, Node.js and MongoDB, with release checks for desktop an
 </tr>
 </table>
 
-<sub><a href="./assets/projects/credits.md">Game artwork credits</a> · Matchup photos by [Robert F. Tobler](https://commons.wikimedia.org/wiki/File:Kamchatka_Brown_Bear_near_Dvuhyurtochnoe_on_2015-07-23.jpg) and [Tuxyso](https://commons.wikimedia.org/wiki/File:Male_Gorilla_gorilla_gorilla_Apenheul_2023_02.jpg), cropped with backgrounds removed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).</sub>
-
-## Developer tools
-
-[**A2-OZOLL tools**](https://github.com/A2-OZOLL/tools) · Two local plugins tested in Codex and Claude Code.
-
-- [**First Five**](https://github.com/A2-OZOLL/tools/blob/main/codex/roblox-first-five/skills/roblox-first-five/SKILL.md) compares Roblox retention in the first five minutes with the wait for the action shown in the thumbnail.
-- [**Find My Edit**](https://github.com/A2-OZOLL/tools/blob/main/codex/find-my-edit/skills/find-my-edit/README.md) finds a missing change across Git worktrees and checks for conflicts with staged and unstaged edits.
-
-[**Pickcut**](https://github.com/RamiNoodle733/pickcut) turns a screen recording into a vertical clip. FFmpeg keeps the gameplay visible while a synchronized close-up reveals the score. [Watch the ten-second example](https://github.com/RamiNoodle733/pickcut/blob/main/example/demo.gif)
-
-## Open source
-
-| Project | Merged change | Pull request |
-| --- | --- | --- |
-| <a href="https://github.com/openclaw/openclaw"><img src="./assets/icons/openclaw.jpg" alt="OpenClaw logo" width="28" height="28" align="middle"/></a>&nbsp; **[OpenClaw](https://github.com/openclaw/openclaw)** | Fixed a gateway restart loop after a failed update, kept case-sensitive peer IDs distinct and clarified how to recover from context overflow. | [#18131](https://github.com/openclaw/openclaw/pull/18131) · [#122006](https://github.com/openclaw/openclaw/pull/122006) · [#12973](https://github.com/openclaw/openclaw/pull/12973) |
-| <a href="https://github.com/simonw/sqlite-utils"><img src="./assets/icons/sqlite-utils.svg" alt="Database icon" width="28" height="28" align="middle"/></a>&nbsp; **[sqlite-utils](https://github.com/simonw/sqlite-utils)** | Handled empty files and header-only CSVs, and isolated tests from installed plugins. | [#837](https://github.com/simonw/sqlite-utils/pull/837) · [#707](https://github.com/simonw/sqlite-utils/pull/707) · [#719](https://github.com/simonw/sqlite-utils/pull/719) |
-| [cli_helpers](https://github.com/dbcli/cli_helpers) | Streamed vertical query results so the first row can print before the last row arrives. | [#138](https://github.com/dbcli/cli_helpers/pull/138) |
-| [python-readability](https://github.com/buriy/python-readability) | Added plain-text article extraction that preserves paragraph breaks. | [#203](https://github.com/buriy/python-readability/pull/203) |
-| [PyExcelerate](https://github.com/kz26/PyExcelerate) | Preserved carriage returns in spreadsheet cell text and formulas. | [#351](https://github.com/kz26/PyExcelerate/pull/351) |
-| [rankmill](https://github.com/Wareeday/rankmill) | Explained why a resumed tuning run can finish without running any new trials. | [#132](https://github.com/Wareeday/rankmill/pull/132) |
-
-<details>
-<summary>More merged contributions</summary>
-
-| Project | Change | Pull request |
-| --- | --- | --- |
-| <a href="https://github.com/simonw/datasette"><img src="./assets/icons/datasette.png" alt="Datasette icon" width="28" height="28" align="middle"/></a>&nbsp; **[Datasette](https://github.com/simonw/datasette)** | Numeric filter parameter coercion | [#2876](https://github.com/simonw/datasette/pull/2876) |
-| <a href="https://github.com/vega/altair"><img src="./assets/icons/altair.png" alt="Vega logo" width="28" height="28" align="middle"/></a>&nbsp; **[Altair](https://github.com/vega/altair)** | Readable Unicode JSON export with an explicit ensure_ascii option, tests, and documentation | [#3952](https://github.com/vega/altair/pull/3952) |
-| <a href="https://github.com/meltano/meltano"><img src="./assets/icons/meltano.png" alt="Meltano logo" width="28" height="28" align="middle"/></a>&nbsp; **[Meltano](https://github.com/meltano/meltano)** | Drop unset .env values and correct documentation | [#9825](https://github.com/meltano/meltano/pull/9825) · [#9833](https://github.com/meltano/meltano/pull/9833) · [#9827](https://github.com/meltano/meltano/pull/9827) |
-| <a href="https://github.com/pandas-dev/pandas"><img src="./assets/icons/pandas.png" alt="pandas logo" width="28" height="28" align="middle"/></a>&nbsp; **[pandas](https://github.com/pandas-dev/pandas)** | Remove an unused shared aggregate documentation template | [#64052](https://github.com/pandas-dev/pandas/pull/64052) |
-| <a href="https://github.com/jupyterlab/jupyterlab"><img src="./assets/icons/jupyter.png" alt="Jupyter logo" width="28" height="28" align="middle"/></a>&nbsp; **[JupyterLab](https://github.com/jupyterlab/jupyterlab)** | Naming consistency in documentation | [#18450](https://github.com/jupyterlab/jupyterlab/pull/18450) |
-| <a href="https://github.com/jupyter/notebook"><img src="./assets/icons/jupyter.png" alt="Jupyter logo" width="28" height="28" align="middle"/></a>&nbsp; **[Jupyter Notebook](https://github.com/jupyter/notebook)** | Repair troubleshooting and migration documentation links | [#7824](https://github.com/jupyter/notebook/pull/7824) |
-| <a href="https://github.com/TrystanScottLambert/pyFoF"><img src="./assets/icons/pyfof.svg" alt="Astronomy icon" width="28" height="28" align="middle"/></a>&nbsp; **[pyFoF](https://github.com/TrystanScottLambert/pyFoF)** | Astronomical input validation, integration, and tests | [#80](https://github.com/TrystanScottLambert/pyFoF/pull/80) |
-| <a href="https://github.com/lingdojo/kana-dojo"><img src="./assets/icons/kana-dojo.png" alt="Kana Dojo organization logo" width="28" height="28" align="middle"/></a>&nbsp; **[Kana Dojo](https://github.com/lingdojo/kana-dojo)** | Educational content contribution | [#3236](https://github.com/lingdojo/kana-dojo/pull/3236) |
+[Game artwork credits](./assets/projects/credits.md)
 
 </details>
 
-[Browse upstream merges](https://github.com/search?q=is%3Apr+author%3ARamiNoodle733+is%3Amerged+-user%3ARamiNoodle733+-org%3AA2-OZOLL&type=pullrequests) · [All merged pull requests](https://github.com/pulls?q=is%3Apr+author%3ARamiNoodle733+is%3Amerged) · <sub>Includes work developed with AI assistance.</sub>
+## Open source
 
-## Experience
+<a href="https://github.com/openclaw/openclaw/pull/18131" title="OpenClaw #18131"><img width="9%" src="./assets/identity/b-claw.png" alt="OpenClaw #18131"/></a> <a href="https://github.com/pandas-dev/pandas/pull/64052" title="pandas #64052"><img width="9%" src="./assets/identity/b-pandas.png" alt="pandas #64052"/></a> <a href="https://github.com/jupyterlab/jupyterlab/pull/18450" title="JupyterLab #18450"><img width="9%" src="./assets/identity/b-jupyter.png" alt="JupyterLab #18450"/></a> <a href="https://github.com/dbcli/cli_helpers/pull/138" title="cli_helpers #138"><img width="9%" src="./assets/identity/b-dbcli.png" alt="cli_helpers #138"/></a> <a href="https://github.com/vega/altair/pull/3952" title="Altair #3952"><img width="9%" src="./assets/identity/b-vega.png" alt="Altair #3952"/></a> <a href="https://github.com/simonw/datasette/pull/2876" title="Datasette #2876"><img width="9%" src="./assets/identity/b-ds.png" alt="Datasette #2876"/></a> <a href="https://github.com/meltano/meltano/pull/9825" title="Meltano #9825"><img width="9%" src="./assets/identity/b-melt.png" alt="Meltano #9825"/></a> <a href="https://github.com/lingdojo/kana-dojo/pull/3236" title="Kana Dojo #3236"><img width="9%" src="./assets/identity/b-kana.png" alt="Kana Dojo #3236"/></a>
 
-- **Retail Brand Representative · Mosaic / Acosta** · Jul 2026–present<br/>
-  Explain Trend Micro cybersecurity products to customers and retail staff.
-- **AI Evaluation Specialist · Outlier AI** · Nov 2024–Mar 2026<br/>
-  Completed 400+ technical AI evaluations over 325 hours. Reviewed generated Python and JavaScript, documented defects and proposed corrections.
-- **Coding Instructor · Coder Kids** · Aug 2024–Jan 2025<br/>
-  Taught Scratch and Python and helped students debug code and resolve setup issues.
+**[OpenClaw #18131](https://github.com/openclaw/openclaw/pull/18131)** &nbsp; Stopped a gateway restart loop after a failed update.
+
+**[cli_helpers #138](https://github.com/dbcli/cli_helpers/pull/138)** &nbsp; Streamed query results so the first row can print before the last arrives.
+
+**[Altair #3952](https://github.com/vega/altair/pull/3952)** &nbsp; Added a JSON export option that keeps Unicode characters readable.
+
+<details>
+<summary>40 merged pull requests across 31 public repositories</summary>
+
+| Repository | Merged pull requests |
+| --- | --- |
+| <img src="./assets/icons/altair.png" alt="" width="22" align="middle"/> &nbsp; [altair](https://github.com/vega/altair) | [#3952](https://github.com/vega/altair/pull/3952 "feat: add ensure_ascii option to to_json() with default False") |
+| <img src="./assets/identity/dbcli.png" alt="" width="22" align="middle"/> &nbsp; [cli_helpers](https://github.com/dbcli/cli_helpers) | [#138](https://github.com/dbcli/cli_helpers/pull/138 "Yield vertical output without buffering the entire result") |
+| <img src="./assets/icons/datasette.png" alt="" width="22" align="middle"/> &nbsp; [datasette](https://github.com/simonw/datasette) | [#2876](https://github.com/simonw/datasette/pull/2876 "Fix float coercion for numeric filter parameters") |
+| <img src="./assets/icons/jupyter.png" alt="" width="22" align="middle"/> &nbsp; [jupyterlab](https://github.com/jupyterlab/jupyterlab) | [#18450](https://github.com/jupyterlab/jupyterlab/pull/18450 "Fix inconsistent JupyterLab capitalization") |
+| <img src="./assets/icons/kana-dojo.png" alt="" width="22" align="middle"/> &nbsp; [kana-dojo](https://github.com/lingdojo/kana-dojo) | [#3236](https://github.com/lingdojo/kana-dojo/pull/3236 "content: add new japan fact") |
+| <img src="./assets/icons/meltano.png" alt="" width="22" align="middle"/> &nbsp; [meltano](https://github.com/meltano/meltano) | [#9833](https://github.com/meltano/meltano/pull/9833 "docs: Fix typo 'the the' -  'the' in manifest.py docstring") · [#9827](https://github.com/meltano/meltano/pull/9827 "docs: Fix typos in DataHub tutorial documentation") · [#9825](https://github.com/meltano/meltano/pull/9825 "fix: Drop `None` values coming from `.env`") |
+| <img src="./assets/icons/jupyter.png" alt="" width="22" align="middle"/> &nbsp; [notebook](https://github.com/jupyter/notebook) | [#7824](https://github.com/jupyter/notebook/pull/7824 "docs: Fix broken links in troubleshooting and migration docs") |
+| <img src="./assets/icons/openclaw.jpg" alt="" width="22" align="middle"/> &nbsp; [openclaw](https://github.com/openclaw/openclaw) | [#122006](https://github.com/openclaw/openclaw/pull/122006 "fix(sessions): preserve case-distinct peers during plugin cleanup") · [#18131](https://github.com/openclaw/openclaw/pull/18131 "fix(update): prevent gateway crash loop after failed self-update") · [#12973](https://github.com/openclaw/openclaw/pull/12973 "fix: suggest /clear in context overflow error message") |
+| <img src="./assets/icons/pandas.png" alt="" width="22" align="middle"/> &nbsp; [pandas](https://github.com/pandas-dev/pandas) | [#64052](https://github.com/pandas-dev/pandas/pull/64052 "CLN: Remove unused _shared_docs['aggregate'] template") |
+| <img src="./assets/icons/pyfof.svg" alt="" width="22" align="middle"/> &nbsp; [pyFoF](https://github.com/TrystanScottLambert/pyFoF) | [#80](https://github.com/TrystanScottLambert/pyFoF/pull/80 "feat: Add astronomical data validation module") |
+| <img src="./assets/icons/sqlite-utils.svg" alt="" width="22" align="middle"/> &nbsp; [sqlite-utils](https://github.com/simonw/sqlite-utils) | [#837](https://github.com/simonw/sqlite-utils/pull/837 "Handle empty input in rows_from_file") · [#719](https://github.com/simonw/sqlite-utils/pull/719 "fix: Plugins are still loaded when running tests") · [#707](https://github.com/simonw/sqlite-utils/pull/707 "Fix: Handle CSV with only header row in --detect-types (fixes #702)") |
+| <img src="./assets/identity/code.svg" alt="" width="22" align="middle"/> &nbsp; [aiowapy](https://github.com/aiowapy/aiowapy) | [#103](https://github.com/aiowapy/aiowapy/pull/103 "test(groups): check the cache on both sides of the TTL boundary") · [#102](https://github.com/aiowapy/aiowapy/pull/102 "fix(qr): reject negative borders before rendering") |
+| <img src="./assets/identity/sky.svg" alt="" width="22" align="middle"/> &nbsp; [AstroIdentify](https://github.com/Adrit-3001/AstroIdentify) | [#11](https://github.com/Adrit-3001/AstroIdentify/pull/11 "Keep one-count speckle out of detections on clipped integer images") · [#10](https://github.com/Adrit-3001/AstroIdentify/pull/10 "Restore the Ruff checks for find_juno.py") |
+| <img src="./assets/identity/terminal.svg" alt="" width="22" align="middle"/> &nbsp; [deckstream](https://github.com/hffgzktbcc-blip/deckstream) | [#323](https://github.com/hffgzktbcc-blip/deckstream/pull/323 "fix(doctor): handle help and reject unknown options before running checks") |
+| <img src="./assets/identity/sky.svg" alt="" width="22" align="middle"/> &nbsp; [epochmatch](https://github.com/RakTikoo/epochmatch) | [#7](https://github.com/RakTikoo/epochmatch/pull/7 "Warn when a named catalogue ID occurs more than once") |
+| <img src="./assets/identity/sky.svg" alt="" width="22" align="middle"/> &nbsp; [fitslog](https://github.com/RakTikoo/fitslog) | [#5](https://github.com/RakTikoo/fitslog/pull/5 "Flag impossible exposure times and coordinates without changing the log") · [#4](https://github.com/RakTikoo/fitslog/pull/4 "Flag zero coordinate scales and singular FITS matrices") |
+| <img src="./assets/identity/boxes.svg" alt="" width="22" align="middle"/> &nbsp; [maarg](https://github.com/Moazzam-Matin/maarg) | [#14](https://github.com/Moazzam-Matin/maarg/pull/14 "Test writes after a SQLite migration and a conflicting insert") |
+| <img src="./assets/identity/terminal.svg" alt="" width="22" align="middle"/> &nbsp; [ops-audit-agents](https://github.com/Wareeday/ops-audit-agents) | [#40](https://github.com/Wareeday/ops-audit-agents/pull/40 "Document offline Compose checks and model routing for both profiles") |
+| <img src="./assets/identity/file.svg" alt="" width="22" align="middle"/> &nbsp; [parkinson-disease](https://github.com/VirusHacks/parkinson-disease) | [#599](https://github.com/VirusHacks/parkinson-disease/pull/599 "fix(docs): preserve repository links inside inline code spans") |
+| <img src="./assets/identity/code.svg" alt="" width="22" align="middle"/> &nbsp; [pcc-lab](https://github.com/simomistralii/pcc-lab) | [#7](https://github.com/simomistralii/pcc-lab/pull/7 "Show a rejected call that violates only the callee precondition") |
+| <img src="./assets/identity/data.svg" alt="" width="22" align="middle"/> &nbsp; [PyExcelerate](https://github.com/kz26/PyExcelerate) | [#351](https://github.com/kz26/PyExcelerate/pull/351 "Preserve carriage returns in cell text and formulas") |
+| <img src="./assets/identity/file.svg" alt="" width="22" align="middle"/> &nbsp; [python-readability](https://github.com/buriy/python-readability) | [#203](https://github.com/buriy/python-readability/pull/203 "Expose plain article text with paragraph breaks") |
+| <img src="./assets/identity/data.svg" alt="" width="22" align="middle"/> &nbsp; [rankmill](https://github.com/Wareeday/rankmill) | [#132](https://github.com/Wareeday/rankmill/pull/132 "Explain why a resumed tuning run has no new trials") |
+| <img src="./assets/identity/data.svg" alt="" width="22" align="middle"/> &nbsp; [repoweight](https://github.com/metraflaxtech-png/repoweight) | [#23](https://github.com/metraflaxtech-png/repoweight/pull/23 "Check that unreadable budget files prevent HTML output") |
+| <img src="./assets/identity/sky.svg" alt="" width="22" align="middle"/> &nbsp; [ridgehop](https://github.com/Joaquincuevas/ridgehop) | [#277](https://github.com/Joaquincuevas/ridgehop/pull/277 "Check that invalid cache ages leave tiles untouched") |
+| <img src="./assets/identity/terminal.svg" alt="" width="22" align="middle"/> &nbsp; [session-bridge](https://github.com/jordanrburger/session-bridge) | [#30](https://github.com/jordanrburger/session-bridge/pull/30 "Expand --clients all during uninstall") |
+| <img src="./assets/identity/file.svg" alt="" width="22" align="middle"/> &nbsp; [ShareClean](https://github.com/OmarH-creator/ShareClean) | [#28](https://github.com/OmarH-creator/ShareClean/pull/28 "Check exact finding columns after Unicode prefixes and CRLF") |
+| <img src="./assets/identity/code.svg" alt="" width="22" align="middle"/> &nbsp; [system-design-mastery](https://github.com/mannietech15/system-design-mastery) | [#275](https://github.com/mannietech15/system-design-mastery/pull/275 "Roll back transactions left open when a scheduled program raises") |
+| <img src="./assets/identity/terminal.svg" alt="" width="22" align="middle"/> &nbsp; [token-goblin](https://github.com/himanshu5trpth/token-goblin) | [#7](https://github.com/himanshu5trpth/token-goblin/pull/7 "Export saved benchmark pairs to CSV offline") |
+| <img src="./assets/identity/sky.svg" alt="" width="22" align="middle"/> &nbsp; [tonight](https://github.com/RakTikoo/tonight) | [#5](https://github.com/RakTikoo/tonight/pull/5 "Plan a night from a FITS or VOTable target list") |
+| <img src="./assets/identity/boxes.svg" alt="" width="22" align="middle"/> &nbsp; [whatsloom](https://github.com/abuzarintelligence/whatsloom) | [#6](https://github.com/abuzarintelligence/whatsloom/pull/6 "Test file walking, path matching and utility boundaries") |
+
+[Live search](https://github.com/search?q=is%3Apr+is%3Apublic+author%3ARamiNoodle733+is%3Amerged+-user%3ARamiNoodle733+-org%3AA2-OZOLL&type=pullrequests) · <sub>December 20, 2026. Includes AI-assisted work.</sub>
+
+</details>
 
 ## Other projects
+
+<a href="https://devpost.com/software/cougar-degree"><img src="./assets/identity/b-cougar.png" alt="" width="37" align="middle"/></a> &nbsp; **[Cougar Degree](https://devpost.com/software/cougar-degree)** &nbsp; UH degree planner · CodeRED Astra, Best Use of DigitalOcean Gradient AI
+
+<a href="https://github.com/RamiNoodle733/loadline"><img src="./assets/identity/b-ll.png" alt="" width="37" align="middle"/></a> &nbsp; **[Loadline](https://github.com/RamiNoodle733/loadline)** &nbsp; Texas grid forecasts · XGBoost · [7,968-hour backtest](https://github.com/RamiNoodle733/loadline/blob/main/results/scorecard.md)
+
+<a href="https://github.com/RamiNoodle733/Perfume-Pal"><img src="./assets/identity/b-perfume.png" alt="" width="37" align="middle"/></a> &nbsp; **[Perfume Pal](https://github.com/RamiNoodle733/Perfume-Pal)** &nbsp; Fragrance formula prototype · FastAPI, Google ADK and Cloud Run
+
+<a href="https://devpost.com/software/cardio-vision-15zp0l"><img src="./assets/identity/b-cv.png" alt="" width="37" align="middle"/></a> &nbsp; **[Cardio Vision](https://devpost.com/software/cardio-vision-15zp0l)** &nbsp; ECG viewer · UH capstone sponsored by <a href="https://www.bostonscientific.com/"><img src="./assets/identity/sponsor.png" alt="Boston Scientific" width="109" align="middle"/></a>
+
+<details>
+<summary>Project demos and technical notes</summary>
 
 <table>
 <tr>
@@ -126,12 +144,28 @@ A Scent Planner and Formula Architect turn fragrance preferences into recipe con
 
 </details>
 
+</details>
+
+<details>
+<summary>Experience and education</summary>
+
+## Experience
+
+- **Retail Brand Representative · Mosaic / Acosta** · Jul 2026–present<br/>
+  Explain Trend Micro cybersecurity products to customers and retail staff.
+- **AI Evaluation Specialist · Outlier AI** · Nov 2024–Mar 2026<br/>
+  Completed 400+ technical AI evaluations over 325 hours. Reviewed generated Python and JavaScript, documented defects and proposed corrections.
+- **Coding Instructor · Coder Kids** · Aug 2024–Jan 2025<br/>
+  Taught Scratch and Python and helped students debug code and resolve setup issues.
+
 ## Education and training
 
 - **University of Houston** · B.S. Computer Science, Cum Laude · May 2025<br/>
   Dean’s List, Spring 2024, Fall 2024 and Spring 2025.
 - **CompTIA A+ ce** · June 2026
 - **Per Scholas IT Support Training** · June 2026 · Hardware, operating systems, networking and support workflows.
+
+</details>
 
 <details>
 <summary>Technical skills</summary>
@@ -155,3 +189,7 @@ Loadline · [Forecast view](https://raminoodle733.github.io/loadline/#forecast) 
 [Refresh workflow](https://github.com/RamiNoodle733/RamiNoodle733/actions/workflows/profile-activity.yml) · [How the graph is generated](./scripts/update_activity_graph.py)
 
 </details>
+
+---
+
+[Rami Abdelrazzaq](https://www.linkedin.com/in/rami-abdelrazzaq) · Houston, TX · B.S. Computer Science, Cum Laude · CompTIA A+
