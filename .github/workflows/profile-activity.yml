@@ -8,6 +8,8 @@ on:
     branches: [main]
     paths:
       - scripts/update_activity_graph.py
+      - scripts/update_contributions.py
+      - tests/test_update_contributions.py
       - .github/workflows/profile-activity.yml
 
 permissions:
@@ -35,5 +37,31 @@ jobs:
             git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
             git add assets/activity-graph.svg
             git commit -m 'chore: refresh profile activity graph'
+            git push origin HEAD:main
+          fi
+
+  contributions:
+    # Serialize the two pushes, but still try this refresh if the graph failed.
+    needs: refresh
+    if: ${{ !cancelled() && github.ref == 'refs/heads/main' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Check out main after the graph job
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          ref: main
+      - name: Test the public contribution directory
+        run: python3 -m unittest discover -s tests -p test_update_contributions.py
+      - name: Refresh public upstream links
+        run: python3 scripts/update_contributions.py
+      - name: Save a changed directory
+        run: |
+          if ! git diff --quiet -- README.md; then
+            git diff --check -- README.md
+            git config user.name 'github-actions[bot]'
+            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+            git add -- README.md
+            git commit -m 'chore: refresh public upstream contributions' -- README.md
             git push origin HEAD:main
           fi

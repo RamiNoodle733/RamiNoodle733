@@ -4,6 +4,8 @@
 
 <a href="https://animalbattlestats.com"><img src="./assets/identity/abs.png" alt="Animal Battle Stats" width="48%" align="middle"/></a> <a href="https://github.com/A2-OZOLL/tools/blob/main/codex/find-my-edit/skills/find-my-edit/README.md"><img src="./assets/identity/edit.png" alt="Find My Edit" width="48%" align="middle"/></a> <a href="https://github.com/A2-OZOLL/tools/blob/main/codex/roblox-first-five/skills/roblox-first-five/SKILL.md"><img src="./assets/identity/five.png" alt="First Five" width="48%" align="middle"/></a> <a href="https://github.com/RamiNoodle733/pickcut"><img src="./assets/identity/cut.png" alt="Pickcut" width="48%" align="middle"/></a>
 
+[Play Who Would Win? on Roblox](https://www.roblox.com/games/113904062957932) &nbsp; · &nbsp; [Try 9 Islands RPG](https://www.roblox.com/games/118592355937726) &nbsp; · &nbsp; [Give a task to your coding agent](https://github.com/A2-OZOLL/tools/blob/main/START.md)
+
 <details>
 <summary>Tools, source code and Roblox games</summary>
 
@@ -11,7 +13,7 @@
 
 **[Find My Edit](https://github.com/A2-OZOLL/tools/blob/main/codex/find-my-edit/skills/find-my-edit/README.md)** · Find a missing edit across Git worktrees and check for conflicts.
 
-**[First Five](https://github.com/A2-OZOLL/tools/blob/main/codex/roblox-first-five/skills/roblox-first-five/SKILL.md)** · Compare player retention with the wait for the first playable moment in a Roblox game.
+**[First Five](https://github.com/A2-OZOLL/tools/blob/main/codex/roblox-first-five/skills/roblox-first-five/SKILL.md)** · Trace the wait for the first player decision from game code. Compare it with player retention when available.
 
 **[Pickcut](https://github.com/RamiNoodle733/pickcut)** · Keep gameplay and the score in view when converting widescreen clips to vertical video. [Demo](https://github.com/RamiNoodle733/pickcut/blob/main/example/demo.gif)
 
