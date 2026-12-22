@@ -51,7 +51,7 @@
 **[Altair #3952](https://github.com/vega/altair/pull/3952)** &nbsp; Added a JSON export option that keeps Unicode characters readable.
 
 <details>
-<summary>40 merged pull requests across 31 public repositories</summary>
+<summary>44 merged pull requests across 35 public repositories</summary>
 
 | Repository | Merged pull requests |
 | --- | --- |
@@ -86,8 +86,12 @@
 | <img src="./assets/identity/terminal.svg" alt="" width="22" align="middle"/> &nbsp; [token-goblin](https://github.com/himanshu5trpth/token-goblin) | [#7](https://github.com/himanshu5trpth/token-goblin/pull/7 "Export saved benchmark pairs to CSV offline") |
 | <img src="./assets/identity/sky.svg" alt="" width="22" align="middle"/> &nbsp; [tonight](https://github.com/RakTikoo/tonight) | [#5](https://github.com/RakTikoo/tonight/pull/5 "Plan a night from a FITS or VOTable target list") |
 | <img src="./assets/identity/boxes.svg" alt="" width="22" align="middle"/> &nbsp; [whatsloom](https://github.com/abuzarintelligence/whatsloom) | [#6](https://github.com/abuzarintelligence/whatsloom/pull/6 "Test file walking, path matching and utility boundaries") |
+| <img src="./assets/identity/code.svg" alt="" width="22" align="middle"/> &nbsp; [xlsx2csv](https://github.com/dilshod/xlsx2csv) | [#345](https://github.com/dilshod/xlsx2csv/pull/345) |
+| <img src="./assets/identity/code.svg" alt="" width="22" align="middle"/> &nbsp; [rawseal](https://github.com/javadzareei/rawseal) | [#71](https://github.com/javadzareei/rawseal/pull/71) |
+| <img src="./assets/identity/code.svg" alt="" width="22" align="middle"/> &nbsp; [tmgit](https://github.com/TiagoMauricio/tmgit) | [#10](https://github.com/TiagoMauricio/tmgit/pull/10) |
+| <img src="./assets/identity/code.svg" alt="" width="22" align="middle"/> &nbsp; [pyxlsb](https://github.com/willtrnr/pyxlsb) | [#57](https://github.com/willtrnr/pyxlsb/pull/57) |
 
-[Live search](https://github.com/search?q=is%3Apr+is%3Apublic+author%3ARamiNoodle733+is%3Amerged+-user%3ARamiNoodle733+-org%3AA2-OZOLL&type=pullrequests) · <sub>December 20, 2026. Includes AI-assisted work.</sub>
+[Live search](https://github.com/search?q=is%3Apr+is%3Apublic+author%3ARamiNoodle733+is%3Amerged+-user%3ARamiNoodle733+-org%3AA2-OZOLL&type=pullrequests) · <sub>December 22, 2026. Includes AI-assisted work.</sub>
 
 </details>
 
