@@ -51,7 +51,7 @@
 **[Altair #3952](https://github.com/vega/altair/pull/3952)** &nbsp; Added a JSON export option that keeps Unicode characters readable.
 
 <details>
-<summary>44 merged pull requests across 35 public repositories</summary>
+<summary>93 merged pull requests across 81 public repositories</summary>
 
 | Repository | Merged pull requests |
 | --- | --- |
@@ -90,8 +90,54 @@
 | <img src="./assets/identity/code.svg" alt="" width="22" align="middle"/> &nbsp; [rawseal](https://github.com/javadzareei/rawseal) | [#71](https://github.com/javadzareei/rawseal/pull/71) |
 | <img src="./assets/identity/code.svg" alt="" width="22" align="middle"/> &nbsp; [tmgit](https://github.com/TiagoMauricio/tmgit) | [#10](https://github.com/TiagoMauricio/tmgit/pull/10) |
 | <img src="./assets/identity/code.svg" alt="" width="22" align="middle"/> &nbsp; [pyxlsb](https://github.com/willtrnr/pyxlsb) | [#57](https://github.com/willtrnr/pyxlsb/pull/57) |
+| <img src="./assets/identity/code.svg" alt="" width="22" align="middle"/> &nbsp; [lapin](https://github.com/amqp-rs/lapin) | [#515](https://github.com/amqp-rs/lapin/pull/515) |
+| <img src="./assets/identity/code.svg" alt="" width="22" align="middle"/> &nbsp; [cli-agent-orchestrator](https://github.com/awslabs/cli-agent-orchestrator) | [#1907](https://github.com/awslabs/cli-agent-orchestrator/pull/1907) |
+| <img src="./assets/identity/code.svg" alt="" width="22" align="middle"/> &nbsp; [remnawave-bedolaga-telegram-bot](https://github.com/BEDOLAGA-DEV/remnawave-bedolaga-telegram-bot) | [#3407](https://github.com/BEDOLAGA-DEV/remnawave-bedolaga-telegram-bot/pull/3407) |
+| <img src="./assets/identity/code.svg" alt="" width="22" align="middle"/> &nbsp; [backlot](https://github.com/brekkylab/backlot) | [#2094](https://github.com/brekkylab/backlot/pull/2094) |
+| <img src="./assets/identity/code.svg" alt="" width="22" align="middle"/> &nbsp; [OpenTAKServer](https://github.com/brian7704/OpenTAKServer) | [#505](https://github.com/brian7704/OpenTAKServer/pull/505) |
+| <img src="./assets/identity/code.svg" alt="" width="22" align="middle"/> &nbsp; [signal-export](https://github.com/carderne/signal-export) | [#254](https://github.com/carderne/signal-export/pull/254) |
+| <img src="./assets/identity/code.svg" alt="" width="22" align="middle"/> &nbsp; [cargo-limit](https://github.com/cargo-limit/cargo-limit) | [#80](https://github.com/cargo-limit/cargo-limit/pull/80) |
+| <img src="./assets/identity/code.svg" alt="" width="22" align="middle"/> &nbsp; [ClickStack](https://github.com/ClickHouse/ClickStack) | [#4020](https://github.com/ClickHouse/ClickStack/pull/4020) |
+| <img src="./assets/identity/code.svg" alt="" width="22" align="middle"/> &nbsp; [pg&#95;clickhouse](https://github.com/ClickHouse/pg_clickhouse) | [#630](https://github.com/ClickHouse/pg_clickhouse/pull/630) |
+| <img src="./assets/identity/code.svg" alt="" width="22" align="middle"/> &nbsp; [alevin-fry](https://github.com/COMBINE-lab/alevin-fry) | [#225](https://github.com/COMBINE-lab/alevin-fry/pull/225) |
+| <img src="./assets/identity/code.svg" alt="" width="22" align="middle"/> &nbsp; [allo](https://github.com/cornell-zhang/allo) | [#632](https://github.com/cornell-zhang/allo/pull/632) |
+| <img src="./assets/identity/code.svg" alt="" width="22" align="middle"/> &nbsp; [gsharp](https://github.com/DavidObando/gsharp) | [#6774](https://github.com/DavidObando/gsharp/pull/6774) |
+| <img src="./assets/identity/code.svg" alt="" width="22" align="middle"/> &nbsp; [Serpent](https://github.com/dolag233/Serpent) | [#137](https://github.com/dolag233/Serpent/pull/137) |
+| <img src="./assets/identity/code.svg" alt="" width="22" align="middle"/> &nbsp; [ff5m](https://github.com/DrA1ex/ff5m) | [#133](https://github.com/DrA1ex/ff5m/pull/133) |
+| <img src="./assets/identity/code.svg" alt="" width="22" align="middle"/> &nbsp; [DragonOS](https://github.com/DragonOS-Community/DragonOS) | [#3261](https://github.com/DragonOS-Community/DragonOS/pull/3261) |
+| <img src="./assets/identity/code.svg" alt="" width="22" align="middle"/> &nbsp; [tucano](https://github.com/eduwxyz/tucano) | [#1020](https://github.com/eduwxyz/tucano/pull/1020) |
+| <img src="./assets/identity/code.svg" alt="" width="22" align="middle"/> &nbsp; [ember-exam](https://github.com/ember-cli/ember-exam) | [#1590](https://github.com/ember-cli/ember-exam/pull/1590) · [#1589](https://github.com/ember-cli/ember-exam/pull/1589) |
+| <img src="./assets/identity/code.svg" alt="" width="22" align="middle"/> &nbsp; [embroider](https://github.com/embroider-build/embroider) | [#2890](https://github.com/embroider-build/embroider/pull/2890) |
+| <img src="./assets/identity/code.svg" alt="" width="22" align="middle"/> &nbsp; [prettier-plugin-jsdoc](https://github.com/fardad-dev/prettier-plugin-jsdoc) | [#278](https://github.com/fardad-dev/prettier-plugin-jsdoc/pull/278) |
+| <img src="./assets/identity/code.svg" alt="" width="22" align="middle"/> &nbsp; [glance](https://github.com/glanceapp/glance) | [#1181](https://github.com/glanceapp/glance/pull/1181) |
+| <img src="./assets/identity/code.svg" alt="" width="22" align="middle"/> &nbsp; [grid-apps](https://github.com/GridSpace/grid-apps) | [#545](https://github.com/GridSpace/grid-apps/pull/545) |
+| <img src="./assets/identity/code.svg" alt="" width="22" align="middle"/> &nbsp; [jetbrains-index-mcp-plugin](https://github.com/hechtcarmel/jetbrains-index-mcp-plugin) | [#502](https://github.com/hechtcarmel/jetbrains-index-mcp-plugin/pull/502) |
+| <img src="./assets/identity/code.svg" alt="" width="22" align="middle"/> &nbsp; [hestiacp](https://github.com/hestiacp/hestiacp) | [#6213](https://github.com/hestiacp/hestiacp/pull/6213) |
+| <img src="./assets/identity/code.svg" alt="" width="22" align="middle"/> &nbsp; [holo](https://github.com/holo-routing/holo) | [#198](https://github.com/holo-routing/holo/pull/198) |
+| <img src="./assets/identity/code.svg" alt="" width="22" align="middle"/> &nbsp; [terraform-provider-sentry](https://github.com/jianyuan/terraform-provider-sentry) | [#1084](https://github.com/jianyuan/terraform-provider-sentry/pull/1084) · [#1077](https://github.com/jianyuan/terraform-provider-sentry/pull/1077) |
+| <img src="./assets/identity/code.svg" alt="" width="22" align="middle"/> &nbsp; [OpenPhoneUse](https://github.com/joungminsung/OpenPhoneUse) | [#104](https://github.com/joungminsung/OpenPhoneUse/pull/104) |
+| <img src="./assets/identity/code.svg" alt="" width="22" align="middle"/> &nbsp; [oracletrace](https://github.com/KaykCaputo/oracletrace) | [#92](https://github.com/KaykCaputo/oracletrace/pull/92) |
+| <img src="./assets/identity/code.svg" alt="" width="22" align="middle"/> &nbsp; [agentsview](https://github.com/kenn-io/agentsview) | [#4617](https://github.com/kenn-io/agentsview/pull/4617) |
+| <img src="./assets/identity/code.svg" alt="" width="22" align="middle"/> &nbsp; [roborev](https://github.com/kenn-io/roborev) | [#2595](https://github.com/kenn-io/roborev/pull/2595) |
+| <img src="./assets/identity/code.svg" alt="" width="22" align="middle"/> &nbsp; [Invio](https://github.com/kittendevv/Invio) | [#218](https://github.com/kittendevv/Invio/pull/218) |
+| <img src="./assets/identity/code.svg" alt="" width="22" align="middle"/> &nbsp; [ds-harness-remote](https://github.com/liguobao/ds-harness-remote) | [#1144](https://github.com/liguobao/ds-harness-remote/pull/1144) |
+| <img src="./assets/identity/code.svg" alt="" width="22" align="middle"/> &nbsp; [mailgun-go](https://github.com/mailgun/mailgun-go) | [#578](https://github.com/mailgun/mailgun-go/pull/578) |
+| <img src="./assets/identity/code.svg" alt="" width="22" align="middle"/> &nbsp; [forest](https://github.com/mikamikasuki/forest) | [#634](https://github.com/mikamikasuki/forest/pull/634) |
+| <img src="./assets/identity/code.svg" alt="" width="22" align="middle"/> &nbsp; [rocketmq-rust](https://github.com/mxsm/rocketmq-rust) | [#15729](https://github.com/mxsm/rocketmq-rust/pull/15729) |
+| <img src="./assets/identity/code.svg" alt="" width="22" align="middle"/> &nbsp; [nixvim](https://github.com/nix-community/nixvim) | [#4600](https://github.com/nix-community/nixvim/pull/4600) |
+| <img src="./assets/identity/code.svg" alt="" width="22" align="middle"/> &nbsp; [strapi-next-monorepo-starter](https://github.com/notum-cz/strapi-next-monorepo-starter) | [#547](https://github.com/notum-cz/strapi-next-monorepo-starter/pull/547) |
+| <img src="./assets/identity/code.svg" alt="" width="22" align="middle"/> &nbsp; [actions](https://github.com/r-lib/actions) | [#1132](https://github.com/r-lib/actions/pull/1132) |
+| <img src="./assets/identity/code.svg" alt="" width="22" align="middle"/> &nbsp; [roundhouse](https://github.com/roundhouse-rb/roundhouse) | [#3072](https://github.com/roundhouse-rb/roundhouse/pull/3072) · [#3065](https://github.com/roundhouse-rb/roundhouse/pull/3065) |
+| <img src="./assets/identity/code.svg" alt="" width="22" align="middle"/> &nbsp; [ant](https://github.com/skudra-go/ant) | [#672](https://github.com/skudra-go/ant/pull/672) |
+| <img src="./assets/identity/code.svg" alt="" width="22" align="middle"/> &nbsp; [pidusage](https://github.com/soyuka/pidusage) | [#199](https://github.com/soyuka/pidusage/pull/199) |
+| <img src="./assets/identity/code.svg" alt="" width="22" align="middle"/> &nbsp; [figcraft](https://github.com/storytold/figcraft) | [#3982](https://github.com/storytold/figcraft/pull/3982) |
+| <img src="./assets/identity/code.svg" alt="" width="22" align="middle"/> &nbsp; [fakesnow](https://github.com/tekumara/fakesnow) | [#557](https://github.com/tekumara/fakesnow/pull/557) |
+| <img src="./assets/identity/code.svg" alt="" width="22" align="middle"/> &nbsp; [tinygo](https://github.com/tinygo-org/tinygo) | [#7489](https://github.com/tinygo-org/tinygo/pull/7489) |
+| <img src="./assets/identity/code.svg" alt="" width="22" align="middle"/> &nbsp; [tsed](https://github.com/tsedio/tsed) | [#3675](https://github.com/tsedio/tsed/pull/3675) |
+| <img src="./assets/identity/code.svg" alt="" width="22" align="middle"/> &nbsp; [wwiv](https://github.com/wwivbbs/wwiv) | [#1906](https://github.com/wwivbbs/wwiv/pull/1906) |
+| <img src="./assets/identity/code.svg" alt="" width="22" align="middle"/> &nbsp; [gortex](https://github.com/zzet/gortex) | [#2768](https://github.com/zzet/gortex/pull/2768) |
 
-[Live search](https://github.com/search?q=is%3Apr+is%3Apublic+author%3ARamiNoodle733+is%3Amerged+-user%3ARamiNoodle733+-org%3AA2-OZOLL&type=pullrequests) · <sub>December 22, 2026. Includes AI-assisted work.</sub>
+[Live search](https://github.com/search?q=is%3Apr+is%3Apublic+author%3ARamiNoodle733+is%3Amerged+-user%3ARamiNoodle733+-org%3AA2-OZOLL&type=pullrequests) · <sub>December 24, 2026. Includes AI-assisted work.</sub>
 
 </details>
 
