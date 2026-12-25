@@ -51,7 +51,7 @@
 **[Altair #3952](https://github.com/vega/altair/pull/3952)** &nbsp; Added a JSON export option that keeps Unicode characters readable.
 
 <details>
-<summary>93 merged pull requests across 81 public repositories</summary>
+<summary>112 merged pull requests across 99 public repositories</summary>
 
 | Repository | Merged pull requests |
 | --- | --- |
@@ -134,10 +134,28 @@
 | <img src="./assets/identity/code.svg" alt="" width="22" align="middle"/> &nbsp; [fakesnow](https://github.com/tekumara/fakesnow) | [#557](https://github.com/tekumara/fakesnow/pull/557) |
 | <img src="./assets/identity/code.svg" alt="" width="22" align="middle"/> &nbsp; [tinygo](https://github.com/tinygo-org/tinygo) | [#7489](https://github.com/tinygo-org/tinygo/pull/7489) |
 | <img src="./assets/identity/code.svg" alt="" width="22" align="middle"/> &nbsp; [tsed](https://github.com/tsedio/tsed) | [#3675](https://github.com/tsedio/tsed/pull/3675) |
-| <img src="./assets/identity/code.svg" alt="" width="22" align="middle"/> &nbsp; [wwiv](https://github.com/wwivbbs/wwiv) | [#1906](https://github.com/wwivbbs/wwiv/pull/1906) |
+| <img src="./assets/identity/code.svg" alt="" width="22" align="middle"/> &nbsp; [wwiv](https://github.com/wwivbbs/wwiv) | [#1909](https://github.com/wwivbbs/wwiv/pull/1909) · [#1906](https://github.com/wwivbbs/wwiv/pull/1906) |
 | <img src="./assets/identity/code.svg" alt="" width="22" align="middle"/> &nbsp; [gortex](https://github.com/zzet/gortex) | [#2768](https://github.com/zzet/gortex/pull/2768) |
+| <img src="./assets/identity/code.svg" alt="" width="22" align="middle"/> &nbsp; [ComfyUI&#95;LayerStyle&#95;Advance](https://github.com/chflame163/ComfyUI_LayerStyle_Advance) | [#154](https://github.com/chflame163/ComfyUI_LayerStyle_Advance/pull/154) |
+| <img src="./assets/identity/code.svg" alt="" width="22" align="middle"/> &nbsp; [libunftp](https://github.com/Cloudinvoke/libunftp) | [#701](https://github.com/Cloudinvoke/libunftp/pull/701) |
+| <img src="./assets/identity/code.svg" alt="" width="22" align="middle"/> &nbsp; [ng-native](https://github.com/coralogix/ng-native) | [#2225](https://github.com/coralogix/ng-native/pull/2225) |
+| <img src="./assets/identity/code.svg" alt="" width="22" align="middle"/> &nbsp; [jsoncons](https://github.com/danielaparker/jsoncons) | [#859](https://github.com/danielaparker/jsoncons/pull/859) |
+| <img src="./assets/identity/code.svg" alt="" width="22" align="middle"/> &nbsp; [ghostfolio](https://github.com/ghostfolio/ghostfolio) | [#8677](https://github.com/ghostfolio/ghostfolio/pull/8677) |
+| <img src="./assets/identity/code.svg" alt="" width="22" align="middle"/> &nbsp; [dev-3.0](https://github.com/h0x91b/dev-3.0) | [#2925](https://github.com/h0x91b/dev-3.0/pull/2925) |
+| <img src="./assets/identity/code.svg" alt="" width="22" align="middle"/> &nbsp; [openrag](https://github.com/linagora/openrag) | [#1745](https://github.com/linagora/openrag/pull/1745) |
+| <img src="./assets/identity/code.svg" alt="" width="22" align="middle"/> &nbsp; [loro](https://github.com/loro-dev/loro) | [#1453](https://github.com/loro-dev/loro/pull/1453) |
+| <img src="./assets/identity/code.svg" alt="" width="22" align="middle"/> &nbsp; [MinecraftDev](https://github.com/minecraft-dev/MinecraftDev) | [#2673](https://github.com/minecraft-dev/MinecraftDev/pull/2673) |
+| <img src="./assets/identity/code.svg" alt="" width="22" align="middle"/> &nbsp; [ng-primitives](https://github.com/ng-primitives/ng-primitives) | [#1214](https://github.com/ng-primitives/ng-primitives/pull/1214) |
+| <img src="./assets/identity/code.svg" alt="" width="22" align="middle"/> &nbsp; [papis](https://github.com/papis/papis) | [#1300](https://github.com/papis/papis/pull/1300) |
+| <img src="./assets/identity/code.svg" alt="" width="22" align="middle"/> &nbsp; [shunt](https://github.com/pleaseai/shunt) | [#954](https://github.com/pleaseai/shunt/pull/954) |
+| <img src="./assets/identity/code.svg" alt="" width="22" align="middle"/> &nbsp; [actual-mcp](https://github.com/s-stefanov/actual-mcp) | [#285](https://github.com/s-stefanov/actual-mcp/pull/285) |
+| <img src="./assets/identity/code.svg" alt="" width="22" align="middle"/> &nbsp; [photofield](https://github.com/SmilyOrg/photofield) | [#208](https://github.com/SmilyOrg/photofield/pull/208) |
+| <img src="./assets/identity/code.svg" alt="" width="22" align="middle"/> &nbsp; [roommind](https://github.com/snazzybean/roommind) | [#695](https://github.com/snazzybean/roommind/pull/695) |
+| <img src="./assets/identity/code.svg" alt="" width="22" align="middle"/> &nbsp; [Termix](https://github.com/Termix-SSH/Termix) | [#2251](https://github.com/Termix-SSH/Termix/pull/2251) |
+| <img src="./assets/identity/code.svg" alt="" width="22" align="middle"/> &nbsp; [twinkle](https://github.com/wikimedia-gadgets/twinkle) | [#2446](https://github.com/wikimedia-gadgets/twinkle/pull/2446) |
+| <img src="./assets/identity/code.svg" alt="" width="22" align="middle"/> &nbsp; [wyw-in-js](https://github.com/wyw-in-js/wyw-in-js) | [#564](https://github.com/wyw-in-js/wyw-in-js/pull/564) |
 
-[Live search](https://github.com/search?q=is%3Apr+is%3Apublic+author%3ARamiNoodle733+is%3Amerged+-user%3ARamiNoodle733+-org%3AA2-OZOLL&type=pullrequests) · <sub>December 24, 2026. Includes AI-assisted work.</sub>
+[Live search](https://github.com/search?q=is%3Apr+is%3Apublic+author%3ARamiNoodle733+is%3Amerged+-user%3ARamiNoodle733+-org%3AA2-OZOLL&type=pullrequests) · <sub>December 25, 2026. Includes AI-assisted work.</sub>
 
 </details>
 
