@@ -51,7 +51,7 @@
 **[Altair #3952](https://github.com/vega/altair/pull/3952)** &nbsp; Added a JSON export option that keeps Unicode characters readable.
 
 <details>
-<summary>112 merged pull requests across 99 public repositories</summary>
+<summary>119 merged pull requests across 106 public repositories</summary>
 
 | Repository | Merged pull requests |
 | --- | --- |
@@ -154,8 +154,15 @@
 | <img src="./assets/identity/code.svg" alt="" width="22" align="middle"/> &nbsp; [Termix](https://github.com/Termix-SSH/Termix) | [#2251](https://github.com/Termix-SSH/Termix/pull/2251) |
 | <img src="./assets/identity/code.svg" alt="" width="22" align="middle"/> &nbsp; [twinkle](https://github.com/wikimedia-gadgets/twinkle) | [#2446](https://github.com/wikimedia-gadgets/twinkle/pull/2446) |
 | <img src="./assets/identity/code.svg" alt="" width="22" align="middle"/> &nbsp; [wyw-in-js](https://github.com/wyw-in-js/wyw-in-js) | [#564](https://github.com/wyw-in-js/wyw-in-js/pull/564) |
+| <img src="./assets/identity/code.svg" alt="" width="22" align="middle"/> &nbsp; [wardrowbe](https://github.com/Anyesh/wardrowbe) | [#422](https://github.com/Anyesh/wardrowbe/pull/422) |
+| <img src="./assets/identity/code.svg" alt="" width="22" align="middle"/> &nbsp; [claude-code-hub](https://github.com/ding113/claude-code-hub) | [#1551](https://github.com/ding113/claude-code-hub/pull/1551) |
+| <img src="./assets/identity/code.svg" alt="" width="22" align="middle"/> &nbsp; [claude-code-karma](https://github.com/JayantDevkar/claude-code-karma) | [#206](https://github.com/JayantDevkar/claude-code-karma/pull/206) |
+| <img src="./assets/identity/code.svg" alt="" width="22" align="middle"/> &nbsp; [ts-jest](https://github.com/kulshekhar/ts-jest) | [#5592](https://github.com/kulshekhar/ts-jest/pull/5592) |
+| <img src="./assets/identity/code.svg" alt="" width="22" align="middle"/> &nbsp; [rxRust](https://github.com/rxRust/rxRust) | [#310](https://github.com/rxRust/rxRust/pull/310) |
+| <img src="./assets/identity/code.svg" alt="" width="22" align="middle"/> &nbsp; [Mobile](https://github.com/Termix-SSH/Mobile) | [#222](https://github.com/Termix-SSH/Mobile/pull/222) |
+| <img src="./assets/identity/code.svg" alt="" width="22" align="middle"/> &nbsp; [homeassistant-solax-modbus](https://github.com/wills106/homeassistant-solax-modbus) | [#2609](https://github.com/wills106/homeassistant-solax-modbus/pull/2609) |
 
-[Live search](https://github.com/search?q=is%3Apr+is%3Apublic+author%3ARamiNoodle733+is%3Amerged+-user%3ARamiNoodle733+-org%3AA2-OZOLL&type=pullrequests) · <sub>December 25, 2026. Includes AI-assisted work.</sub>
+[Live search](https://github.com/search?q=is%3Apr+is%3Apublic+author%3ARamiNoodle733+is%3Amerged+-user%3ARamiNoodle733+-org%3AA2-OZOLL&type=pullrequests) · <sub>December 26, 2026. Includes AI-assisted work.</sub>
 
 </details>
 
