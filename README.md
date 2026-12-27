@@ -51,7 +51,7 @@
 **[Altair #3952](https://github.com/vega/altair/pull/3952)** &nbsp; Added a JSON export option that keeps Unicode characters readable.
 
 <details>
-<summary>119 merged pull requests across 106 public repositories</summary>
+<summary>132 merged pull requests across 118 public repositories</summary>
 
 | Repository | Merged pull requests |
 | --- | --- |
@@ -120,7 +120,7 @@
 | <img src="./assets/identity/code.svg" alt="" width="22" align="middle"/> &nbsp; [agentsview](https://github.com/kenn-io/agentsview) | [#4617](https://github.com/kenn-io/agentsview/pull/4617) |
 | <img src="./assets/identity/code.svg" alt="" width="22" align="middle"/> &nbsp; [roborev](https://github.com/kenn-io/roborev) | [#2595](https://github.com/kenn-io/roborev/pull/2595) |
 | <img src="./assets/identity/code.svg" alt="" width="22" align="middle"/> &nbsp; [Invio](https://github.com/kittendevv/Invio) | [#218](https://github.com/kittendevv/Invio/pull/218) |
-| <img src="./assets/identity/code.svg" alt="" width="22" align="middle"/> &nbsp; [ds-harness-remote](https://github.com/liguobao/ds-harness-remote) | [#1144](https://github.com/liguobao/ds-harness-remote/pull/1144) |
+| <img src="./assets/identity/code.svg" alt="" width="22" align="middle"/> &nbsp; [ds-harness-remote](https://github.com/liguobao/ds-harness-remote) | [#1154](https://github.com/liguobao/ds-harness-remote/pull/1154) · [#1144](https://github.com/liguobao/ds-harness-remote/pull/1144) |
 | <img src="./assets/identity/code.svg" alt="" width="22" align="middle"/> &nbsp; [mailgun-go](https://github.com/mailgun/mailgun-go) | [#578](https://github.com/mailgun/mailgun-go/pull/578) |
 | <img src="./assets/identity/code.svg" alt="" width="22" align="middle"/> &nbsp; [forest](https://github.com/mikamikasuki/forest) | [#634](https://github.com/mikamikasuki/forest/pull/634) |
 | <img src="./assets/identity/code.svg" alt="" width="22" align="middle"/> &nbsp; [rocketmq-rust](https://github.com/mxsm/rocketmq-rust) | [#15729](https://github.com/mxsm/rocketmq-rust/pull/15729) |
@@ -161,8 +161,20 @@
 | <img src="./assets/identity/code.svg" alt="" width="22" align="middle"/> &nbsp; [rxRust](https://github.com/rxRust/rxRust) | [#310](https://github.com/rxRust/rxRust/pull/310) |
 | <img src="./assets/identity/code.svg" alt="" width="22" align="middle"/> &nbsp; [Mobile](https://github.com/Termix-SSH/Mobile) | [#222](https://github.com/Termix-SSH/Mobile/pull/222) |
 | <img src="./assets/identity/code.svg" alt="" width="22" align="middle"/> &nbsp; [homeassistant-solax-modbus](https://github.com/wills106/homeassistant-solax-modbus) | [#2609](https://github.com/wills106/homeassistant-solax-modbus/pull/2609) |
+| <img src="./assets/identity/code.svg" alt="" width="22" align="middle"/> &nbsp; [aisw](https://github.com/burakdede/aisw) | [#354](https://github.com/burakdede/aisw/pull/354) |
+| <img src="./assets/identity/code.svg" alt="" width="22" align="middle"/> &nbsp; [pi-packages](https://github.com/gotgenes/pi-packages) | [#1220](https://github.com/gotgenes/pi-packages/pull/1220) |
+| <img src="./assets/identity/code.svg" alt="" width="22" align="middle"/> &nbsp; [guessit](https://github.com/guessit-io/guessit) | [#1078](https://github.com/guessit-io/guessit/pull/1078) |
+| <img src="./assets/identity/code.svg" alt="" width="22" align="middle"/> &nbsp; [pebrel](https://github.com/Kuddev/pebrel) | [#1340](https://github.com/Kuddev/pebrel/pull/1340) |
+| <img src="./assets/identity/code.svg" alt="" width="22" align="middle"/> &nbsp; [MicYou](https://github.com/MicYou-Dev/MicYou) | [#418](https://github.com/MicYou-Dev/MicYou/pull/418) |
+| <img src="./assets/identity/code.svg" alt="" width="22" align="middle"/> &nbsp; [mucommander](https://github.com/mucommander/mucommander) | [#1551](https://github.com/mucommander/mucommander/pull/1551) |
+| <img src="./assets/identity/code.svg" alt="" width="22" align="middle"/> &nbsp; [dsh-meow-memory](https://github.com/Phant0Meow/dsh-meow-memory) | [#157](https://github.com/Phant0Meow/dsh-meow-memory/pull/157) |
+| <img src="./assets/identity/code.svg" alt="" width="22" align="middle"/> &nbsp; [hapi](https://github.com/tiann/hapi) | [#3075](https://github.com/tiann/hapi/pull/3075) |
+| <img src="./assets/identity/code.svg" alt="" width="22" align="middle"/> &nbsp; [proxy-agents](https://github.com/TooTallNate/proxy-agents) | [#566](https://github.com/TooTallNate/proxy-agents/pull/566) |
+| <img src="./assets/identity/code.svg" alt="" width="22" align="middle"/> &nbsp; [py4web](https://github.com/web2py/py4web) | [#1085](https://github.com/web2py/py4web/pull/1085) |
+| <img src="./assets/identity/code.svg" alt="" width="22" align="middle"/> &nbsp; [kensaku](https://github.com/yjid/kensaku) | [#292](https://github.com/yjid/kensaku/pull/292) |
+| <img src="./assets/identity/code.svg" alt="" width="22" align="middle"/> &nbsp; [Aether](https://github.com/Zhou-Shilin/Aether) | [#125](https://github.com/Zhou-Shilin/Aether/pull/125) |
 
-[Live search](https://github.com/search?q=is%3Apr+is%3Apublic+author%3ARamiNoodle733+is%3Amerged+-user%3ARamiNoodle733+-org%3AA2-OZOLL&type=pullrequests) · <sub>December 26, 2026. Includes AI-assisted work.</sub>
+[Live search](https://github.com/search?q=is%3Apr+is%3Apublic+author%3ARamiNoodle733+is%3Amerged+-user%3ARamiNoodle733+-org%3AA2-OZOLL&type=pullrequests) · <sub>December 27, 2026. Includes AI-assisted work.</sub>
 
 </details>
 
