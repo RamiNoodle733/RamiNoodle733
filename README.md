@@ -51,7 +51,7 @@
 **[Altair #3952](https://github.com/vega/altair/pull/3952)** &nbsp; Added a JSON export option that keeps Unicode characters readable.
 
 <details>
-<summary>132 merged pull requests across 118 public repositories</summary>
+<summary>135 merged pull requests across 121 public repositories</summary>
 
 | Repository | Merged pull requests |
 | --- | --- |
@@ -173,8 +173,11 @@
 | <img src="./assets/identity/code.svg" alt="" width="22" align="middle"/> &nbsp; [py4web](https://github.com/web2py/py4web) | [#1085](https://github.com/web2py/py4web/pull/1085) |
 | <img src="./assets/identity/code.svg" alt="" width="22" align="middle"/> &nbsp; [kensaku](https://github.com/yjid/kensaku) | [#292](https://github.com/yjid/kensaku/pull/292) |
 | <img src="./assets/identity/code.svg" alt="" width="22" align="middle"/> &nbsp; [Aether](https://github.com/Zhou-Shilin/Aether) | [#125](https://github.com/Zhou-Shilin/Aether/pull/125) |
+| <img src="./assets/identity/code.svg" alt="" width="22" align="middle"/> &nbsp; [nevi](https://github.com/anthonyamaro15/nevi) | [#571](https://github.com/anthonyamaro15/nevi/pull/571) |
+| <img src="./assets/identity/code.svg" alt="" width="22" align="middle"/> &nbsp; [cooklang-rs](https://github.com/cooklang/cooklang-rs) | [#182](https://github.com/cooklang/cooklang-rs/pull/182) |
+| <img src="./assets/identity/code.svg" alt="" width="22" align="middle"/> &nbsp; [AqaraGateway](https://github.com/niceboygithub/AqaraGateway) | [#415](https://github.com/niceboygithub/AqaraGateway/pull/415) |
 
-[Live search](https://github.com/search?q=is%3Apr+is%3Apublic+author%3ARamiNoodle733+is%3Amerged+-user%3ARamiNoodle733+-org%3AA2-OZOLL&type=pullrequests) · <sub>December 27, 2026. Includes AI-assisted work.</sub>
+[Live search](https://github.com/search?q=is%3Apr+is%3Apublic+author%3ARamiNoodle733+is%3Amerged+-user%3ARamiNoodle733+-org%3AA2-OZOLL&type=pullrequests) · <sub>December 28, 2026. Includes AI-assisted work.</sub>
 
 </details>
 
