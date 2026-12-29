@@ -51,7 +51,7 @@
 **[Altair #3952](https://github.com/vega/altair/pull/3952)** &nbsp; Added a JSON export option that keeps Unicode characters readable.
 
 <details>
-<summary>135 merged pull requests across 121 public repositories</summary>
+<summary>149 merged pull requests across 135 public repositories</summary>
 
 | Repository | Merged pull requests |
 | --- | --- |
@@ -176,8 +176,22 @@
 | <img src="./assets/identity/code.svg" alt="" width="22" align="middle"/> &nbsp; [nevi](https://github.com/anthonyamaro15/nevi) | [#571](https://github.com/anthonyamaro15/nevi/pull/571) |
 | <img src="./assets/identity/code.svg" alt="" width="22" align="middle"/> &nbsp; [cooklang-rs](https://github.com/cooklang/cooklang-rs) | [#182](https://github.com/cooklang/cooklang-rs/pull/182) |
 | <img src="./assets/identity/code.svg" alt="" width="22" align="middle"/> &nbsp; [AqaraGateway](https://github.com/niceboygithub/AqaraGateway) | [#415](https://github.com/niceboygithub/AqaraGateway/pull/415) |
+| <img src="./assets/identity/code.svg" alt="" width="22" align="middle"/> &nbsp; [MCP-tools-lab](https://github.com/github-community-gitam/MCP-tools-lab) | [#24](https://github.com/github-community-gitam/MCP-tools-lab/pull/24) |
+| <img src="./assets/identity/code.svg" alt="" width="22" align="middle"/> &nbsp; [jest](https://github.com/jestjs/jest) | [#16761](https://github.com/jestjs/jest/pull/16761) |
+| <img src="./assets/identity/code.svg" alt="" width="22" align="middle"/> &nbsp; [KLineChart](https://github.com/klinecharts/KLineChart) | [#939](https://github.com/klinecharts/KLineChart/pull/939) |
+| <img src="./assets/identity/code.svg" alt="" width="22" align="middle"/> &nbsp; [uniffi-rs](https://github.com/mozilla/uniffi-rs) | [#3141](https://github.com/mozilla/uniffi-rs/pull/3141) |
+| <img src="./assets/identity/code.svg" alt="" width="22" align="middle"/> &nbsp; [Roslynk](https://github.com/mrpmorris/Roslynk) | [#235](https://github.com/mrpmorris/Roslynk/pull/235) |
+| <img src="./assets/identity/code.svg" alt="" width="22" align="middle"/> &nbsp; [vscode-sqltools](https://github.com/mtxr/vscode-sqltools) | [#1683](https://github.com/mtxr/vscode-sqltools/pull/1683) |
+| <img src="./assets/identity/code.svg" alt="" width="22" align="middle"/> &nbsp; [netbox-docker](https://github.com/netbox-community/netbox-docker) | [#1795](https://github.com/netbox-community/netbox-docker/pull/1795) |
+| <img src="./assets/identity/code.svg" alt="" width="22" align="middle"/> &nbsp; [let-go](https://github.com/nooga/let-go) | [#1207](https://github.com/nooga/let-go/pull/1207) |
+| <img src="./assets/identity/code.svg" alt="" width="22" align="middle"/> &nbsp; [sonar-cxx](https://github.com/SonarOpenCommunity/sonar-cxx) | [#3186](https://github.com/SonarOpenCommunity/sonar-cxx/pull/3186) |
+| <img src="./assets/identity/code.svg" alt="" width="22" align="middle"/> &nbsp; [RackPeek](https://github.com/Timmoth/RackPeek) | [#377](https://github.com/Timmoth/RackPeek/pull/377) |
+| <img src="./assets/identity/code.svg" alt="" width="22" align="middle"/> &nbsp; [Mouser](https://github.com/TomBadash/Mouser) | [#358](https://github.com/TomBadash/Mouser/pull/358) |
+| <img src="./assets/identity/code.svg" alt="" width="22" align="middle"/> &nbsp; [rspack](https://github.com/web-infra-dev/rspack) | [#18105](https://github.com/web-infra-dev/rspack/pull/18105) |
+| <img src="./assets/identity/code.svg" alt="" width="22" align="middle"/> &nbsp; [xDiT](https://github.com/xdit-project/xDiT) | [#1203](https://github.com/xdit-project/xDiT/pull/1203) |
+| <img src="./assets/identity/code.svg" alt="" width="22" align="middle"/> &nbsp; [mcp&#95;excalidraw](https://github.com/yctimlin/mcp_excalidraw) | [#162](https://github.com/yctimlin/mcp_excalidraw/pull/162) |
 
-[Live search](https://github.com/search?q=is%3Apr+is%3Apublic+author%3ARamiNoodle733+is%3Amerged+-user%3ARamiNoodle733+-org%3AA2-OZOLL&type=pullrequests) · <sub>December 28, 2026. Includes AI-assisted work.</sub>
+[Live search](https://github.com/search?q=is%3Apr+is%3Apublic+author%3ARamiNoodle733+is%3Amerged+-user%3ARamiNoodle733+-org%3AA2-OZOLL&type=pullrequests) · <sub>December 29, 2026. Includes AI-assisted work.</sub>
 
 </details>
 
