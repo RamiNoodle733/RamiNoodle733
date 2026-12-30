@@ -51,7 +51,7 @@
 **[Altair #3952](https://github.com/vega/altair/pull/3952)** &nbsp; Added a JSON export option that keeps Unicode characters readable.
 
 <details>
-<summary>149 merged pull requests across 135 public repositories</summary>
+<summary>158 merged pull requests across 144 public repositories</summary>
 
 | Repository | Merged pull requests |
 | --- | --- |
@@ -190,8 +190,17 @@
 | <img src="./assets/identity/code.svg" alt="" width="22" align="middle"/> &nbsp; [rspack](https://github.com/web-infra-dev/rspack) | [#18105](https://github.com/web-infra-dev/rspack/pull/18105) |
 | <img src="./assets/identity/code.svg" alt="" width="22" align="middle"/> &nbsp; [xDiT](https://github.com/xdit-project/xDiT) | [#1203](https://github.com/xdit-project/xDiT/pull/1203) |
 | <img src="./assets/identity/code.svg" alt="" width="22" align="middle"/> &nbsp; [mcp&#95;excalidraw](https://github.com/yctimlin/mcp_excalidraw) | [#162](https://github.com/yctimlin/mcp_excalidraw/pull/162) |
+| <img src="./assets/identity/code.svg" alt="" width="22" align="middle"/> &nbsp; [aptly](https://github.com/aptly-dev/aptly) | [#1688](https://github.com/aptly-dev/aptly/pull/1688) |
+| <img src="./assets/identity/code.svg" alt="" width="22" align="middle"/> &nbsp; [arrayfire](https://github.com/arrayfire/arrayfire) | [#3773](https://github.com/arrayfire/arrayfire/pull/3773) |
+| <img src="./assets/identity/code.svg" alt="" width="22" align="middle"/> &nbsp; [javacpp-presets](https://github.com/bytedeco/javacpp-presets) | [#1838](https://github.com/bytedeco/javacpp-presets/pull/1838) |
+| <img src="./assets/identity/code.svg" alt="" width="22" align="middle"/> &nbsp; [dial9](https://github.com/dial9-rs/dial9) | [#1243](https://github.com/dial9-rs/dial9/pull/1243) |
+| <img src="./assets/identity/code.svg" alt="" width="22" align="middle"/> &nbsp; [oto](https://github.com/ebitengine/oto) | [#341](https://github.com/ebitengine/oto/pull/341) |
+| <img src="./assets/identity/code.svg" alt="" width="22" align="middle"/> &nbsp; [material-icons-browser-extension](https://github.com/material-extensions/material-icons-browser-extension) | [#173](https://github.com/material-extensions/material-icons-browser-extension/pull/173) |
+| <img src="./assets/identity/code.svg" alt="" width="22" align="middle"/> &nbsp; [Happy-Hare](https://github.com/moggieuk/Happy-Hare) | [#1740](https://github.com/moggieuk/Happy-Hare/pull/1740) |
+| <img src="./assets/identity/code.svg" alt="" width="22" align="middle"/> &nbsp; [pyexcel-ods3](https://github.com/pyexcel/pyexcel-ods3) | [#45](https://github.com/pyexcel/pyexcel-ods3/pull/45) |
+| <img src="./assets/identity/code.svg" alt="" width="22" align="middle"/> &nbsp; [SquachWatch-CYD](https://github.com/skizzophrenic/SquachWatch-CYD) | [#236](https://github.com/skizzophrenic/SquachWatch-CYD/pull/236) |
 
-[Live search](https://github.com/search?q=is%3Apr+is%3Apublic+author%3ARamiNoodle733+is%3Amerged+-user%3ARamiNoodle733+-org%3AA2-OZOLL&type=pullrequests) · <sub>December 29, 2026. Includes AI-assisted work.</sub>
+[Live search](https://github.com/search?q=is%3Apr+is%3Apublic+author%3ARamiNoodle733+is%3Amerged+-user%3ARamiNoodle733+-org%3AA2-OZOLL&type=pullrequests) · <sub>December 30, 2026. Includes AI-assisted work.</sub>
 
 </details>
 
