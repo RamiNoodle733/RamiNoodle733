@@ -51,7 +51,7 @@
 **[Altair #3952](https://github.com/vega/altair/pull/3952)** &nbsp; Added a JSON export option that keeps Unicode characters readable.
 
 <details>
-<summary>158 merged pull requests across 144 public repositories</summary>
+<summary>166 merged pull requests across 152 public repositories</summary>
 
 | Repository | Merged pull requests |
 | --- | --- |
@@ -199,8 +199,16 @@
 | <img src="./assets/identity/code.svg" alt="" width="22" align="middle"/> &nbsp; [Happy-Hare](https://github.com/moggieuk/Happy-Hare) | [#1740](https://github.com/moggieuk/Happy-Hare/pull/1740) |
 | <img src="./assets/identity/code.svg" alt="" width="22" align="middle"/> &nbsp; [pyexcel-ods3](https://github.com/pyexcel/pyexcel-ods3) | [#45](https://github.com/pyexcel/pyexcel-ods3/pull/45) |
 | <img src="./assets/identity/code.svg" alt="" width="22" align="middle"/> &nbsp; [SquachWatch-CYD](https://github.com/skizzophrenic/SquachWatch-CYD) | [#236](https://github.com/skizzophrenic/SquachWatch-CYD/pull/236) |
+| <img src="./assets/identity/code.svg" alt="" width="22" align="middle"/> &nbsp; [OpenChatCut](https://github.com/0xsline/OpenChatCut) | [#326](https://github.com/0xsline/OpenChatCut/pull/326) |
+| <img src="./assets/identity/code.svg" alt="" width="22" align="middle"/> &nbsp; [contrast-doctor](https://github.com/aamirtechs/contrast-doctor) | [#7](https://github.com/aamirtechs/contrast-doctor/pull/7) |
+| <img src="./assets/identity/code.svg" alt="" width="22" align="middle"/> &nbsp; [fuel-surcharge-doctor](https://github.com/aamirtechs/fuel-surcharge-doctor) | [#5](https://github.com/aamirtechs/fuel-surcharge-doctor/pull/5) |
+| <img src="./assets/identity/code.svg" alt="" width="22" align="middle"/> &nbsp; [Hiddify-Manager](https://github.com/hiddify/Hiddify-Manager) | [#5779](https://github.com/hiddify/Hiddify-Manager/pull/5779) |
+| <img src="./assets/identity/code.svg" alt="" width="22" align="middle"/> &nbsp; [pi-mcp-adapter](https://github.com/nicobailon/pi-mcp-adapter) | [#1005](https://github.com/nicobailon/pi-mcp-adapter/pull/1005) |
+| <img src="./assets/identity/code.svg" alt="" width="22" align="middle"/> &nbsp; [retrace](https://github.com/Sanjays2402/retrace) | [#21](https://github.com/Sanjays2402/retrace/pull/21) |
+| <img src="./assets/identity/code.svg" alt="" width="22" align="middle"/> &nbsp; [dsh-blender-plugin](https://github.com/sixtysevenlf/dsh-blender-plugin) | [#139](https://github.com/sixtysevenlf/dsh-blender-plugin/pull/139) |
+| <img src="./assets/identity/code.svg" alt="" width="22" align="middle"/> &nbsp; [SaveDesktop](https://github.com/vikdevelop/SaveDesktop) | [#589](https://github.com/vikdevelop/SaveDesktop/pull/589) |
 
-[Live search](https://github.com/search?q=is%3Apr+is%3Apublic+author%3ARamiNoodle733+is%3Amerged+-user%3ARamiNoodle733+-org%3AA2-OZOLL&type=pullrequests) · <sub>December 30, 2026. Includes AI-assisted work.</sub>
+[Live search](https://github.com/search?q=is%3Apr+is%3Apublic+author%3ARamiNoodle733+is%3Amerged+-user%3ARamiNoodle733+-org%3AA2-OZOLL&type=pullrequests) · <sub>December 31, 2026. Includes AI-assisted work.</sub>
 
 </details>
 
